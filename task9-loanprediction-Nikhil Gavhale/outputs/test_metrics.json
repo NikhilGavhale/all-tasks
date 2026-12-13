@@ -1,0 +1,9 @@
+{
+  "model": "Random Forest",
+  "accuracy": 0.8455,
+  "precision (approved)": 0.9125,
+  "recall (approved)": 0.8588,
+  "F1": 0.8848,
+  "ROC-AUC": 0.8684,
+  "baseline_accuracy": 0.6911
+}

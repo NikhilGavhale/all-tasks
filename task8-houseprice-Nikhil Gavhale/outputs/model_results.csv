@@ -1,0 +1,4 @@
+model,CV RMSE (train),CV RMSE std,Test RMSE,Test MAE,Test R2,Within 10% of price (%)
+Linear Regression,67849,1563,69127,49645,0.635,25.7
+Decision Tree,62071,1499,62018,40303,0.706,34.8
+Random Forest,50128,591,49447,31758,0.813,45.1
